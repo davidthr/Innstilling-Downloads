@@ -1,5 +1,7 @@
 # Innstilling Launcher
 
+[Setja upp nýjan Proxmox-gám eða Raspberry Pi](Install.md)
+
 [Sækja fyrir Windows x64](https://github.com/davidthr/Innstilling-Downloads/releases/latest/download/Innstilling-Setup.exe) · [Sækja fyrir Mac með Apple Silicon](https://github.com/davidthr/Innstilling-Downloads/releases/latest/download/Innstilling-macOS-arm64.zip) · [Útgáfur](https://github.com/davidthr/Innstilling-Downloads/releases)
 
 Engin innskráning eða GitHub-lykill þarf til að sækja forritið eða leita að uppfærslum. Pakkarnir eru til prófunar. Prófaðu á þinni tölvu utan sýningartíma. Windows-pakkinn hefur ekki verið keyrður á Windows-vél.
