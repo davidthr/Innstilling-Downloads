@@ -27,3 +27,5 @@ Notaðu **Atvikaskrá → Opna gagnamöppu** til að finna gögnin. Lokaðu þj�
 - macOS notar ~/Library/Application Support/InnstillingServer.
 
 Þetta er stakur skjáborðsþjónn. Linux-þjónustur fyrir Google Drive, innbyggt Eos Autosave/Companion og samstillt þjónapar fylgja ekki með. Að keyra við hlið Bitfocus Companion er óháð þeim þjónustum.
+
+[Uppfærslur fyrir Raspberry Pi og Proxmox CT](Linux.md)
