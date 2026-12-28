@@ -1,2 +1,29 @@
-# Innstilling-Downloads
-Innstilling Launcher • opinberar uppsetningarskrár fyrir Windows og macOS
+# Innstilling Launcher
+
+[Sækja fyrir Windows x64](https://github.com/davidthr/Innstilling-Downloads/releases/latest/download/Innstilling-Setup.exe) · [Sækja fyrir Mac með Apple Silicon](https://github.com/davidthr/Innstilling-Downloads/releases/latest/download/Innstilling-macOS-arm64.zip) · [Útgáfur](https://github.com/davidthr/Innstilling-Downloads/releases)
+
+Engin innskráning eða GitHub-lykill þarf til að sækja forritið eða leita að uppfærslum. Pakkarnir eru til prófunar. Prófaðu á þinni tölvu utan sýningartíma. Windows-pakkinn hefur ekki verið keyrður á Windows-vél.
+
+Prófunarútgáfa fyrir Windows x64 og Apple Silicon. Þjónn 1.10.19, Python og Qt fylgja með. Engin uppsetning á Nginx, Docker eða sýndarvél. Hver tölva keyrir sjálfstæðan þjón með sínum gagnagrunni. Gögn frá öðrum þjóni flytjast ekki sjálfkrafa.
+
+## Fyrsta ræsing
+
+1. Á Windows skaltu opna **Innstilling-Setup.exe** og síðan **Innstilling** á skjáborðinu. Á Mac skaltu afþjappa **Innstilling-macOS-arm64.zip**, færa **Innstilling.app** í Applications og opna það. Windows-pakkinn er án Authenticode-undirskriftar. Mac-pakkinn er undirritaður staðbundið, án Developer ID og Apple-notarization. Stýrikerfin geta varað við eða stöðvað ræsingu.
+2. Veldu starfsmannanet fyrir síma. Á einu neti skaltu halda **Sama og starfsmannanet**. Ef ljósaborðið er á sérneti skaltu velja kort þess. Veldu kort sem þegar eru með IPv4-tölu. Til að aftengja aukakort skaltu fyrst velja sameiginlegt net og staðfesta endurræsingu.
+3. Haltu HTTPS á 443 fyrir QR-pörun. Annað laust HTTPS-port virkar fyrir vefviðmótið. OSC-portið er móttökuport Eos á ljósaborðinu. Það tekur ekki yfir vefport Companion á tölvunni. Eos-vistfang má vera autt fyrir vinnu án ljósaborðs.
+4. Veldu **Ræsa þjón** og búðu til lykilorð fyrir notandann **admin**. Veldu **Opna stjórnborð**. Vafrinn notar sérstaka staðbundna tengingu á 127.0.0.1. Aðrir á starfsmannaundirnetinu tengjast um HTTPS. Athugaðu að eldveggur tölvunnar leyfi tengingar frá símunum á því neti.
+5. Veldu **QR-kóði** og skannaðu í Innstillingu á síma á sama undirneti. Pörun notar opinbert rótarvottorð tölvunnar. Engum einkalykli er deilt og traustsstillingar stýrikerfisins breytast ekki. Við breytt starfsmannavistfang þarf að para aftur. DHCP-frátekt hentar vel.
+6. Breyttu stillingum utan sýningartíma, veldu **Endurræsa**, prófaðu tenginguna og staðfestu innan 120 sekúndna. Annars reynir forritið fyrri stillingar. Hafðu bæði kort tengd á meðan.
+
+## Dagleg notkun
+
+Lokun gluggans felur hann ef tákn er tiltækt á valmyndastiku eða tilkynningasvæði. Opnaðu valmynd táknsins og veldu **Hætta** til að loka forritinu. Sjálfvirk ræsing á sér stað við innskráningu notanda. Slökktu á henni fyrir fjarlægingu.
+
+**Tilkynna nýjar útgáfur** leitar við ræsingu og á sex tíma fresti án GitHub-aðgangs. Veldu **Leita núna** fyrir aukaleit. Smelltu á gula borðann til að sækja nýjan pakka. Forritið sannreynir undirritaðar útgáfuupplýsingar, stærð og SHA-256 áður en það opnar niðurhalsmöppuna. Uppsetning hefst aðeins þegar þú opnar pakkann. Ef þú notar 1.0.0 þarftu að sækja 1.0.1 handvirkt einu sinni.
+
+Notaðu **Atvikaskrá → Opna gagnamöppu** til að finna gögnin. Lokaðu þjóninum áður en þú afritar möppuna og geymdu afrit á vernduðum stað. Hún geymir gagnagrunn og einkalykla. Uppfærsla á sömu tölvu undir sama notanda heldur möppunni.
+
+- Windows notar %LOCALAPPDATA%\InnstillingServer. Eldri Windows-prófunarútgáfan notar sama gagnagrunn. Lokaðu henni fyrst. Nýja forritið gefur út sitt eigið vottorð.
+- macOS notar ~/Library/Application Support/InnstillingServer.
+
+Þetta er stakur skjáborðsþjónn. Linux-þjónustur fyrir Google Drive, innbyggt Eos Autosave/Companion og samstillt þjónapar fylgja ekki með. Að keyra við hlið Bitfocus Companion er óháð þeim þjónustum.
