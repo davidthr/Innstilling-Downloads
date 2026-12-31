@@ -10,7 +10,7 @@ Prófunarútgáfa fyrir Windows x64 og Apple Silicon. Þjónn 1.10.19, Python og
 
 ## Fyrsta ræsing
 
-1. Á Windows skaltu opna **Innstilling-Setup.exe** og síðan **Innstilling** á skjáborðinu. Á Mac skaltu afþjappa **Innstilling-macOS-arm64.zip**, færa **Innstilling.app** í Applications og opna það. Windows-pakkinn er án Authenticode-undirskriftar. Mac-pakkinn er undirritaður staðbundið, án Developer ID og Apple-notarization. Stýrikerfin geta varað við eða stöðvað ræsingu.
+1. Á Windows skaltu opna **Innstilling-Setup.exe** og síðan **Innstilling** á skjáborðinu. Á Mac skaltu afþjappa **Innstilling-macOS-arm64.zip**, færa **Innstilling.app** í Applications og opna það. Windows-pakkinn er án Authenticode-undirskriftar. Mac-pakkinn er undirritaður með Developer ID og staðfestur af Apple (notarization).
 2. Veldu starfsmannanet fyrir síma. Á einu neti skaltu halda **Sama og starfsmannanet**. Ef ljósaborðið er á sérneti skaltu velja kort þess. Veldu kort sem þegar eru með IPv4-tölu. Til að aftengja aukakort skaltu fyrst velja sameiginlegt net og staðfesta endurræsingu.
 3. Haltu HTTPS á 443 fyrir QR-pörun. Annað laust HTTPS-port virkar fyrir vefviðmótið. OSC-portið er móttökuport Eos á ljósaborðinu. Það tekur ekki yfir vefport Companion á tölvunni. Eos-vistfang má vera autt fyrir vinnu án ljósaborðs.
 4. Veldu **Ræsa þjón** og búðu til lykilorð fyrir notandann **admin**. Veldu **Opna stjórnborð**. Vafrinn notar sérstaka staðbundna tengingu á 127.0.0.1. Aðrir á starfsmannaundirnetinu tengjast um HTTPS. Athugaðu að eldveggur tölvunnar leyfi tengingar frá símunum á því neti.
