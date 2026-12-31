@@ -6,7 +6,7 @@
 
 Engin innskráning eða GitHub-lykill þarf til að sækja forritið eða leita að uppfærslum. Pakkarnir eru til prófunar. Prófaðu á þinni tölvu utan sýningartíma. Windows-pakkinn hefur ekki verið keyrður á Windows-vél.
 
-Prófunarútgáfa fyrir Windows x64 og Apple Silicon. Þjónn 1.10.19, Python og Qt fylgja með. Engin uppsetning á Nginx, Docker eða sýndarvél. Hver tölva keyrir sjálfstæðan þjón með sínum gagnagrunni. Gögn frá öðrum þjóni flytjast ekki sjálfkrafa.
+Prófunarútgáfa fyrir Windows x64 og Apple Silicon. Mac-pakkinn inniheldur þjón 1.10.54 og Windows-pakkinn þjón 1.10.19. Python og Qt fylgja með. Ef þú ert með Launcher 1.0.1 á Mac skaltu sækja nýja Mac-pakkann handvirkt og skipta út forritinu þegar þjónninn er stöðvaður. Engin uppsetning á Nginx, Docker eða sýndarvél. Hver tölva keyrir sjálfstæðan þjón með sínum gagnagrunni. Gögn frá öðrum þjóni flytjast ekki sjálfkrafa.
 
 ## Fyrsta ræsing
 
