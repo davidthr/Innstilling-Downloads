@@ -6,7 +6,7 @@
 
 Engin innskráning eða GitHub-lykill þarf til að sækja forritið eða leita að uppfærslum. Pakkarnir eru til prófunar. Prófaðu á þinni tölvu utan sýningartíma. Windows-pakkinn hefur ekki verið keyrður á Windows-vél.
 
-Prófunarútgáfa fyrir Windows x64 og Apple Silicon. Mac-pakkinn inniheldur þjón 1.10.55 og Windows-pakkinn þjón 1.10.19. Python og Qt fylgja með. Engin uppsetning á Nginx, Docker eða sýndarvél. Hver tölva keyrir sjálfstæðan þjón með sínum gagnagrunni. Gögn frá öðrum þjóni flytjast ekki sjálfkrafa.
+Prófunarútgáfa fyrir Windows x64 og Apple Silicon. Báðir pakkar innihalda þjón 1.10.55. Python og Qt fylgja með. Engin uppsetning á Nginx, Docker eða sýndarvél. Hver tölva keyrir sjálfstæðan þjón með sínum gagnagrunni. Gögn frá öðrum þjóni flytjast ekki sjálfkrafa.
 
 ## Fyrsta ræsing
 
@@ -29,7 +29,7 @@ Ef þú ert með Launcher 1.0.1 eða eldri þarftu að sækja nýja Mac-pakkann 
 Þegar uppfærslan er tilbúin skaltu stöðva þjóninn utan sýningartíma og velja **Setja upp … og endurræsa**. Launcher þarf skrifréttindi í möppu forritsins. Hann geymir fyrra appið og skráir slóðina í atvikaskrána. Ef lokaprófun mistekst reynir hann að setja fyrra appið aftur á sinn stað.
 
 ### Windows
-**Tilkynna nýjar útgáfur** leitar við ræsingu og á sex tíma fresti án GitHub-aðgangs. Veldu **Leita núna** fyrir aukaleit. Smelltu á gula borðann til að sækja nýjan pakka. Forritið sannreynir undirritaðar útgáfuupplýsingar, stærð og SHA-256 áður en það opnar niðurhalsmöppuna. Uppsetning hefst aðeins þegar þú opnar pakkann. Ef þú notar 1.0.0 þarftu að sækja 1.0.1 handvirkt einu sinni.
+**Tilkynna nýjar útgáfur** leitar við ræsingu og á sex tíma fresti án GitHub-aðgangs. Veldu **Leita núna** fyrir aukaleit. Smelltu á gula borðann til að sækja nýjan pakka. Forritið sannreynir undirritaðar útgáfuupplýsingar, stærð og SHA-256 áður en það opnar niðurhalsmöppuna. Uppsetning hefst aðeins þegar þú opnar pakkann. Ef þú notar 1.0.0 þarftu að sækja 1.0.2 handvirkt einu sinni.
 
 Notaðu **Atvikaskrá → Opna gagnamöppu** til að finna gögnin. Lokaðu þjóninum áður en þú afritar möppuna og geymdu afrit á vernduðum stað. Hún geymir gagnagrunn og einkalykla. Uppfærsla á sömu tölvu undir sama notanda heldur möppunni.
 
