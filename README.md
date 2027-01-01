@@ -2,11 +2,11 @@
 
 [Setja upp nýjan Proxmox-gám eða Raspberry Pi](Install.md)
 
-[Sækja fyrir Windows x64](https://github.com/davidthr/Innstilling-Downloads/releases/latest/download/Innstilling-Setup.exe) · [Sækja fyrir Mac með Apple Silicon](https://github.com/davidthr/Innstilling-Downloads/releases/latest/download/Innstilling-macOS-arm64.zip) · [Útgáfur](https://github.com/davidthr/Innstilling-Downloads/releases)
+[Sækja fyrir Windows x64](https://github.com/davidthr/Innstilling-Downloads/releases/latest/download/Innstilling-Setup.exe) · [Sækja fyrir Mac með Apple Silicon](https://github.com/davidthr/Innstilling-Downloads/releases/download/mac-v1.10.55/Innstilling-macOS-arm64.zip) · [Útgáfur](https://github.com/davidthr/Innstilling-Downloads/releases)
 
 Engin innskráning eða GitHub-lykill þarf til að sækja forritið eða leita að uppfærslum. Pakkarnir eru til prófunar. Prófaðu á þinni tölvu utan sýningartíma. Windows-pakkinn hefur ekki verið keyrður á Windows-vél.
 
-Prófunarútgáfa fyrir Windows x64 og Apple Silicon. Mac-pakkinn inniheldur þjón 1.10.54 og Windows-pakkinn þjón 1.10.19. Python og Qt fylgja með. Ef þú ert með Launcher 1.0.1 á Mac skaltu sækja nýja Mac-pakkann handvirkt og skipta út forritinu þegar þjónninn er stöðvaður. Engin uppsetning á Nginx, Docker eða sýndarvél. Hver tölva keyrir sjálfstæðan þjón með sínum gagnagrunni. Gögn frá öðrum þjóni flytjast ekki sjálfkrafa.
+Prófunarútgáfa fyrir Windows x64 og Apple Silicon. Mac-pakkinn inniheldur þjón 1.10.55 og Windows-pakkinn þjón 1.10.19. Python og Qt fylgja með. Engin uppsetning á Nginx, Docker eða sýndarvél. Hver tölva keyrir sjálfstæðan þjón með sínum gagnagrunni. Gögn frá öðrum þjóni flytjast ekki sjálfkrafa.
 
 ## Fyrsta ræsing
 
@@ -21,6 +21,14 @@ Prófunarútgáfa fyrir Windows x64 og Apple Silicon. Mac-pakkinn inniheldur þj
 
 Lokun gluggans felur hann ef tákn er tiltækt á valmyndastiku eða tilkynningasvæði. Opnaðu valmynd táknsins og veldu **Hætta** til að loka forritinu. Sjálfvirk ræsing á sér stað við innskráningu notanda. Slökktu á henni fyrir fjarlægingu.
 
+### Mac
+Ef þú ert með Launcher 1.0.1 eða eldri þarftu að sækja nýja Mac-pakkann einu sinni. Stöðvaðu þjóninn, veldu **Hætta** og skiptu út Innstilling.app í Applications. Stillingar og gögn haldast á sínum stað.
+
+**Sækja uppfærslur sjálfkrafa** leitar að nýjum Mac-pakka við ræsingu og á sex tíma fresti. Niðurhal fer fram í bakgrunni. Veldu **Leita núna** til að athuga strax. Forritið sannreynir undirritaða útgáfuskrá, stærð, gátsummu og undirskrift appsins.
+
+Þegar uppfærslan er tilbúin skaltu stöðva þjóninn utan sýningartíma og velja **Setja upp … og endurræsa**. Launcher þarf skrifréttindi í möppu forritsins. Hann geymir fyrra appið og skráir slóðina í atvikaskrána. Ef lokaprófun mistekst reynir hann að setja fyrra appið aftur á sinn stað.
+
+### Windows
 **Tilkynna nýjar útgáfur** leitar við ræsingu og á sex tíma fresti án GitHub-aðgangs. Veldu **Leita núna** fyrir aukaleit. Smelltu á gula borðann til að sækja nýjan pakka. Forritið sannreynir undirritaðar útgáfuupplýsingar, stærð og SHA-256 áður en það opnar niðurhalsmöppuna. Uppsetning hefst aðeins þegar þú opnar pakkann. Ef þú notar 1.0.0 þarftu að sækja 1.0.1 handvirkt einu sinni.
 
 Notaðu **Atvikaskrá → Opna gagnamöppu** til að finna gögnin. Lokaðu þjóninum áður en þú afritar möppuna og geymdu afrit á vernduðum stað. Hún geymir gagnagrunn og einkalykla. Uppfærsla á sömu tölvu undir sama notanda heldur möppunni.
